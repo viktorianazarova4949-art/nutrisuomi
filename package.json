@@ -1,0 +1,12 @@
+{
+  "name": "nutrisuomi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Подбор рецептов по ассортименту финских магазинов с помощью Grok",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

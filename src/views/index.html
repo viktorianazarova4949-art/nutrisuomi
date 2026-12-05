@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8f5">
+    <meta name="description" content="Terveellisiä reseptejä suomalaisista ruokakaupoista. Pohjoismainen ruokavalio, ravitsemustieto ja arjen ostosideat.">
+    <title>NutriSuomi — ravitsemustiede Suomessa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#etusivu" aria-label="NutriSuomi">
+          <span class="brand-mark">N</span>
+          <span>NutriSuomi</span>
+        </a>
+        <nav class="topnav" aria-label="Päänavigaatio">
+          <a class="nav-link" href="#etusivu" data-i18n="nav.home">Etusivu</a>
+          <a class="nav-link" href="#ravitsemus" data-i18n="nav.nutrition">Ravitsemus</a>
+          <a class="nav-link" href="#pohjoinen" data-i18n="nav.nordic">Pohjoismainen ruokavalio</a>
+          <a class="nav-link" href="#reseptit" data-i18n="nav.recipes">Reseptit</a>
+          <a class="nav-link" href="#fermentointi" data-i18n="nav.fermentation">Fermentointi</a>
+          <a class="nav-link" href="#kaupat" data-i18n="nav.stores">Kaupat</a>
+          <a class="nav-link" href="#ostoslista" data-i18n="nav.shopping">Ostoslista</a>
+          <a class="nav-link" href="#artikkelit" data-i18n="nav.articles">Artikkelit</a>
+        </nav>
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Vaihda venäjän kieleen">RU</button>
+      </header>
+
+      <main>
+        <div class="page-panel" id="page-home" data-page-panel="home">
+        <section class="hero" id="etusivu">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="hero.eyebrow">Ravitsemustiede Suomessa</span></p>
+            <h1 data-i18n="hero.title">Hyvää ruokaa,<br><em>läheltä ja helposti.</em></h1>
+            <p class="hero-description" data-i18n="hero.description">Terveellisiä ruokaideoita Lidlistä, Prismasta ja K-Citymarketista — pohjoismaisella otteella ja ilman turhia sääntöjä.</p>
+            <a class="text-link" href="#kaupat"><span data-i18n="hero.cta">Aloita valitsemalla kauppa</span><span aria-hidden="true">↘</span></a>
+          </div>
+          <div class="hero-art">
+            <img class="hero-photo" src="/assets/finland-lake.jpg" alt="">
+            <div class="art-note note-top" aria-hidden="true"><span>01</span><span data-i18n="hero.note1">Pohjoisen maut</span></div>
+            <div class="art-note note-bottom" aria-hidden="true"><span>02</span><span data-i18n="hero.note2">Arjen valinnat</span></div>
+            <a class="photo-credit hero-photo-credit" href="https://commons.wikimedia.org/wiki/File:Muuratj%C3%A4rvi_Lake_and_Forest%2C_Finland%2C_August_2013.JPG" target="_blank" rel="noreferrer">Kambiz Ghafouri · CC BY-SA 3.0 ↗</a>
+          </div>
+          <div class="hero-index"><span>01</span><span class="index-rule"></span><span>06</span></div>
+        </section>
+
+        <section class="feature-strip" aria-label="NutriSuomen periaatteet">
+          <article class="feature-item"><span class="feature-number">01</span><div><h2 data-i18n="features.scienceTitle">Ravitsemustieto</h2><p data-i18n="features.scienceText">Selkeää tietoa ruoan koostumuksesta.</p></div></article>
+          <article class="feature-item"><span class="feature-number">02</span><div><h2 data-i18n="features.nordicTitle">Pohjoiset raaka-aineet</h2><p data-i18n="features.nordicText">Kauraa, marjoja, kalaa ja juureksia.</p></div></article>
+          <article class="feature-item"><span class="feature-number">03</span><div><h2 data-i18n="features.practicalTitle">Kauppojen valikoima</h2><p data-i18n="features.practicalText">Ideoita tutuista ruokakaupoista.</p></div></article>
+        </section>
+        <section class="workflow-panel" aria-label="NutriSuomen käyttöpolku">
+          <h2 data-i18n="workflow.title">Näin löydät sopivan aterian</h2>
+          <ol class="workflow-steps">
+            <li><a href="#kaupat"><span>01</span><strong data-i18n="workflow.store">Valitse kauppa</strong></a></li>
+            <li><a href="#ostoslista"><span>02</span><strong data-i18n="workflow.products">Merkitse kotona olevat tuotteet</strong></a></li>
+            <li><a href="#reseptit"><span>03</span><strong data-i18n="workflow.recipes">Katso sopivat reseptit</strong></a></li>
+            <li><a href="#ostoslista"><span>04</span><strong data-i18n="workflow.list">Tulosta ostoslista</strong></a></li>
+          </ol>
+        </section>
+        </div>
+
+        <section class="page-panel content-section nutrition-section" id="ravitsemus" data-page-panel="nutrition" hidden>
+          <div class="section-heading">
+            <div><p class="eyebrow" data-i18n="nutrition.eyebrow">Ravitsemus</p><h2 data-i18n="nutrition.title">Mitä lautaselta löytyy?</h2></div>
+            <p class="section-side-copy" data-i18n="nutrition.intro">Tutustu ruoan eri osiin ja tee arkeen sopivia valintoja.</p>
+          </div>
+          <div class="nutrition-grid">
+            <article class="nutrition-card"><span class="nutrition-icon">◒</span><h3 data-i18n="nutrition.carbsTitle">Hiilihydraatit</h3><p data-i18n="nutrition.carbsText">Kaura, ruis ja muut viljat ovat osa monipuolista ruokavaliota.</p></article>
+            <article class="nutrition-card"><span class="nutrition-icon">◉</span><h3 data-i18n="nutrition.proteinTitle">Proteiinit</h3><p data-i18n="nutrition.proteinText">Kala, palkokasvit, maitotuotteet ja kasviproteiinit tuovat vaihtelua.</p></article>
+            <article class="nutrition-card"><span class="nutrition-icon">✳</span><h3 data-i18n="nutrition.plantsTitle">Kasvikset ja marjat</h3><p data-i18n="nutrition.plantsText">Vaihtele värejä ja kokeile sesongin kasviksia, hedelmiä ja marjoja.</p></article>
+          </div>
+        </section>
+
+        <section class="page-panel nordic-section" id="pohjoinen" data-page-panel="nordic" hidden>
+          <div class="nordic-copy">
+            <p class="eyebrow" data-i18n="nordic.eyebrow">Pohjoismainen ruokavalio</p>
+            <h2 data-i18n="nordic.title">Luonnon rytmissä,<br><em>arjen ehdoilla.</em></h2>
+            <p data-i18n="nordic.description">Pohjoisen ruokaperinteessä kohtaavat täysjyväviljat, juurekset, marjat, kala ja palkokasvit. Valitse sesongin mukaan ja kokoa omaan arkeesi sopivia aterioita.</p>
+            <a class="text-link" href="#reseptit"><span data-i18n="nordic.cta">Tutustu resepteihin</span><span aria-hidden="true">↘</span></a>
+          </div>
+          <div class="nordic-photo"><img src="/assets/recipes/nordic-table.jpg" alt="" data-i18n-alt="nordic.imageAlt"></div>
+        </section>
+
+        <section class="page-panel fermentation-section content-section" id="fermentointi" data-page-panel="fermentation" hidden>
+          <div class="section-heading fermentation-heading">
+            <div><p class="eyebrow" data-i18n="fermentation.eyebrow">Hapatetut ruoat</p><h2 data-i18n="fermentation.title">Mitä fermentointi tarkoittaa?</h2></div>
+            <p class="section-side-copy" data-i18n="fermentation.intro">Mikrobit muuttavat ruoan sokereita hapoiksi ja tuovat makuun happamuutta.</p>
+          </div>
+          <div class="fermentation-hero">
+            <div class="fermentation-hero-copy">
+              <span class="fermentation-type" data-i18n="fermentation.type">Esimerkki: maitohappokäyminen</span>
+              <h3 data-i18n="fermentation.explainerTitle">Suolaa, kasviksia ja aikaa</h3>
+              <p data-i18n="fermentation.explainer">Kaali suolataan ja pidetään oman liemensä alla. Maitohappobakteerit käyttävät kasvisten sokereita ja happamoittavat seosta. Hapan maku syntyy käymisen aikana — tämä ei ole sama asia kuin nopea etikkamarinadi.</p>
+              <a class="fermentation-source-link" href="https://nchfp.uga.edu/how/ferment/recipes/sauerkraut/" target="_blank" rel="noreferrer" data-i18n="fermentation.sourceLink">Katso testattu hapankaaliohje ↗</a>
+            </div>
+            <figure class="fermentation-jar-art">
+              <img src="/assets/fermentation/sauerkraut-jar.svg" alt="" data-i18n-alt="fermentation.jarAlt">
+              <figcaption data-i18n="fermentation.illustrationCaption">Kaali käymässä suolaliemessä — kuvitus</figcaption>
+            </figure>
+          </div>
+
+          <section class="fermentation-process">
+            <div class="section-heading">
+              <div><p class="eyebrow" data-i18n="fermentation.processEyebrow">Vaihe vaiheelta</p><h3 data-i18n="fermentation.processTitle">Näin hapatus etenee</h3></div>
+              <p class="section-side-copy" data-i18n="fermentation.processIntro">Pidä kaali liemen alla ja anna luonnollisen käymisen tehdä työnsä.</p>
+            </div>
+            <img class="fermentation-process-image" src="/assets/fermentation/fermentation-process.svg" alt="" data-i18n-alt="fermentation.processAlt">
+            <ol class="fermentation-steps">
+              <li><span>01</span><strong data-i18n="fermentation.step1Title">Pilko kaali</strong><p data-i18n="fermentation.step1Text">Punnitse puhdas, tuore kaali.</p></li>
+              <li><span>02</span><strong data-i18n="fermentation.step2Title">Lisää suola</strong><p data-i18n="fermentation.step2Text">Käytä testatun ohjeen määrää: 3 rkl suolaa / noin 2,3 kg kaalia.</p></li>
+              <li><span>03</span><strong data-i18n="fermentation.step3Title">Pakkaa liemen alle</strong><p data-i18n="fermentation.step3Text">Painele puhtaaseen astiaan niin, että kaali peittyy nesteellä.</p></li>
+              <li><span>04</span><strong data-i18n="fermentation.step4Title">Käytä ja jäähdytä</strong><p data-i18n="fermentation.step4Text">Noin 21–24 °C:ssa käyminen kestää usein 3–4 viikkoa. Valmis hapankaali säilytetään jääkaapissa.</p></li>
+            </ol>
+          </section>
+
+          <aside class="fermentation-safety" role="note">
+            <span class="fermentation-safety-icon" aria-hidden="true">!</span>
+            <div><h3 data-i18n="fermentation.safetyTitle">Tärkeää turvallisuudesta</h3><p data-i18n="fermentation.safetyText">Käytä puhdasta, elintarvikekäyttöön sopivaa astiaa ja luotettavaa ohjetta. Älä vähennä hapankaalin suolaa, ja pidä kasvikset liemen alla koko käymisen ajan. Jos pinnalle tulee hometta tai tuoksu on pilaantunut, älä maista tuotetta.</p></div>
+          </aside>
+
+          <section class="fermentation-recipes">
+            <div class="section-heading">
+              <div><p class="eyebrow" data-i18n="fermentation.recipesEyebrow">Kokeile kotona</p><h3 data-i18n="fermentation.recipesTitle">Hapankaali ja reseptit</h3></div>
+              <p class="section-side-copy" data-i18n="fermentation.recipesIntro">Noudata testatun ohjeen määriä ja säilytä valmis tuote kylmässä.</p>
+            </div>
+            <div class="fermentation-recipe-grid">
+              <article class="fermentation-recipe-card">
+                <figure class="fermentation-recipe-photo">
+                  <img src="/assets/fermentation/sauerkraut-jar.svg" alt="" data-i18n-alt="fermentation.sauerkrautAlt">
+                  <figcaption data-i18n="fermentation.illustrationCaption">Kaali käymässä suolaliemessä — kuvitus</figcaption>
+                </figure>
+                <div class="fermentation-recipe-copy">
+                  <span class="fermentation-recipe-meta" data-i18n="fermentation.recipe1Meta">Fermentointi · noin 3–4 viikkoa</span>
+                  <h4 data-i18n="fermentation.recipe1Title">Perinteinen hapankaali</h4>
+                  <p data-i18n="fermentation.recipe1Description">Yksinkertainen lähtökohta maitohappokäymiseen.</p>
+                  <strong data-i18n="fermentation.ingredients">Ainekset</strong>
+                  <ul><li data-i18n="fermentation.recipe1Ingredient1">Noin 2,3 kg tuoretta valkokaalia (5 lb)</li><li data-i18n="fermentation.recipe1Ingredient2">3 rkl säilöntä- tai peittaussuolaa</li></ul>
+                  <strong data-i18n="fermentation.method">Valmistus</strong>
+                  <ol><li data-i18n="fermentation.recipe1Step1">Suikaloi kaali ja sekoita se huolellisesti suolaan.</li><li data-i18n="fermentation.recipe1Step2">Painele vähintään noin 3,8 litran puhtaaseen elintarvikeastiaan, kunnes kaalin omaa nestettä nousee pinnalle. Lisää puhdas paino.</li><li data-i18n="fermentation.recipe1Step3">Pidä kaali 2,5–5 cm liemen pinnan alla. Käytä 21–24 °C:ssa noin 3–4 viikkoa ja siirrä valmiina jääkaappiin.</li></ol>
+                  <a class="fermentation-source-link" href="https://nchfp.uga.edu/how/ferment/recipes/sauerkraut/" target="_blank" rel="noreferrer" data-i18n="fermentation.sourceLink">Katso testattu hapankaaliohje ↗</a>
+                </div>
+              </article>
+              <article class="fermentation-recipe-card">
+                <figure class="fermentation-recipe-photo">
+                  <img src="/assets/recipes/ruisleipa-silli.jpg" alt="" data-i18n-alt="fermentation.ryeImageAlt" loading="lazy">
+                  <a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Ristet_rugbr%C3%B8d_med_r%C3%B8get_sild%2C_r%C3%B8r%C3%A6g_og_skalottel%C3%B8g_%284315325951%29.jpg" target="_blank" rel="noreferrer">cyclonebill · CC BY-SA 2.0 ↗</a>
+                </figure>
+                <div class="fermentation-recipe-copy">
+                  <span class="fermentation-recipe-meta" data-i18n="fermentation.recipe2Meta">Tarjoiluidea · 10 min</span>
+                  <h4 data-i18n="fermentation.recipe2Title">Ruisleipä, silli ja hapankaali</h4>
+                  <p data-i18n="fermentation.recipe2Description">Lisää hapankaali kylmänä ruisleivän ja sillin rinnalle.</p>
+                  <strong data-i18n="fermentation.ingredients">Ainekset</strong>
+                  <ul><li data-i18n="fermentation.recipe2Ingredient1">2 viipaletta ruisleipää</li><li data-i18n="fermentation.recipe2Ingredient2">40 g silliä</li><li data-i18n="fermentation.recipe2Ingredient3">2 rkl valmista hapankaalia</li><li data-i18n="fermentation.recipe2Ingredient4">1 rkl maustamatonta skyriä</li></ul>
+                  <strong data-i18n="fermentation.method">Valmistus</strong>
+                  <ol><li data-i18n="fermentation.recipe2Step1">Levitä leivälle ohut kerros skyriä.</li><li data-i18n="fermentation.recipe2Step2">Lisää silli ja valuta hapankaali. Tarjoa kylmänä leivän kanssa.</li></ol>
+                </div>
+              </article>
+              <article class="fermentation-recipe-card">
+                <figure class="fermentation-recipe-photo">
+                  <img src="/assets/recipes/lentil-bolognese.jpg" alt="" data-i18n-alt="fermentation.pastaImageAlt" loading="lazy">
+                  <a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Pasta%2C_Rocket%2C_Red_Lentils_%26_Goat_Cheese_%284370431939%29.jpg" target="_blank" rel="noreferrer">Katrin Gilger · CC BY-SA 2.0 ↗</a>
+                </figure>
+                <div class="fermentation-recipe-copy">
+                  <span class="fermentation-recipe-meta" data-i18n="fermentation.recipe3Meta">Tarjoiluidea · 30 min</span>
+                  <h4 data-i18n="fermentation.recipe3Title">Linssibolognese hapankaalilla</h4>
+                  <p data-i18n="fermentation.recipe3Description">Kokoa tuttu linssipasta ja tarjoa hapankaali erikseen raikkaana lisukkeena.</p>
+                  <strong data-i18n="fermentation.ingredients">Ainekset</strong>
+                  <ul><li data-i18n="fermentation.recipe3Ingredient1">1 annos valmista linssibolognesea täysjyväpastalla</li><li data-i18n="fermentation.recipe3Ingredient2">1–2 rkl hapankaalia annosta kohti</li></ul>
+                  <strong data-i18n="fermentation.method">Valmistus</strong>
+                  <ol><li data-i18n="fermentation.recipe3Step1">Valmista linssibolognese reseptin ohjeella.</li><li data-i18n="fermentation.recipe3Step2">Lisää hapankaali lautaselle kylmänä vasta tarjoiltaessa.</li></ol>
+                  <a class="fermentation-source-link" href="#reseptit"><span data-i18n="fermentation.existingRecipeLink">Avaa linssibolognesen resepti ↗</span></a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <p class="fermentation-sources"><span data-i18n="fermentation.sourcesLabel">Menetelmä ja turvallisuus:</span>
+            <a href="https://nchfp.uga.edu/how/ferment/recipes/sauerkraut/" target="_blank" rel="noreferrer">National Center for Home Food Preservation — Sauerkraut ↗</a>
+            <a href="https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/general-information-on-fermenting/" target="_blank" rel="noreferrer" data-i18n="fermentation.generalSource">Fermentoinnin yleiset ohjeet ↗</a>
+          </p>
+        </section>
+
+        <section class="page-panel recipes-section content-section" id="reseptit" data-page-panel="recipes" hidden>
+          <div class="section-heading recipes-heading">
+            <div><p class="eyebrow" data-i18n="recipes.eyebrow">Reseptit suomalaisista kaupoista</p><h2 data-i18n="recipes.title">Hyvää ruokaa, helposti<span class="heading-dot">.</span></h2></div>
+            <p class="recipe-caption" data-i18n="recipes.caption">Valitse kauppa ja löydä siihen sopivia ideoita.</p>
+          </div>
+          <div class="filter-row" id="recipe-filter-list" role="group" aria-label="Reseptisuodattimet"></div>
+          <div class="recipe-grid" id="recipe-list"><p class="loading">Ladataan reseptejä…</p></div>
+          <div class="catalog-notice" role="note"><span aria-hidden="true">i</span><p data-i18n="recipes.disclaimer">Reseptit perustuvat esimerkkivalikoimaan; hintoja ja saldoja ei ole vahvistettu.</p></div>
+        </section>
+
+        <section class="page-panel stores-section content-section" id="kaupat" data-page-panel="stores" hidden>
+          <div class="section-heading">
+            <div><p class="eyebrow" data-i18n="stores.eyebrow">Kaupat</p><h2 data-i18n="stores.title">Löydä oma lähikauppasi</h2></div>
+            <p class="section-side-copy" data-i18n="stores.intro">Valitse kauppa rajataksesi reseptit ja tuotteet.</p>
+          </div>
+          <div class="catalog-notice" role="note"><span aria-hidden="true">i</span><p data-i18n="stores.demoNotice">Tämä on esimerkkivalikoima. Tuotteiden saatavuutta, varastosaldoja tai hintoja ei ole vahvistettu.</p></div>
+          <div class="store-list" id="store-list" role="group" aria-label="Valitse kauppa"><p class="loading">Ladataan kauppoja…</p></div>
+          <div class="store-comparison" id="store-comparison"></div>
+        </section>
+
+        <section class="page-panel shopping-section content-section" id="ostoslista" data-page-panel="shopping" hidden>
+          <div class="shopping-heading">
+            <div><p class="eyebrow" data-i18n="shopping.eyebrow">Ostoslista ja resepti-ideat</p><h2 data-i18n="shopping.title">Mitä sinulla on jo kotona?</h2><p class="panel-intro" data-i18n="shopping.intro">Valitse tuotteet — löydämme niihin sopivia reseptejä.</p></div>
+          </div>
+          <p class="storage-status" id="storage-status" role="status" hidden></p>
+          <div class="workspace">
+            <div class="product-panel">
+              <div class="section-heading panel-heading">
+                <h3 data-i18n="shopping.productsTitle">Valitse tuotteet</h3>
+                <span class="selection-count"><strong id="selected-count">0</strong> <span data-i18n="shopping.selected">valittu</span></span>
+              </div>
+              <div class="category-row" id="category-list" aria-label="Tuoteryhmät"></div>
+              <div class="product-grid" id="product-list"><p class="loading">Ladataan tuotteita…</p></div>
+            </div>
+            <div class="shopping-sidebar">
+              <aside class="basket-card">
+                <div class="basket-icon">✳</div>
+                <p class="eyebrow" data-i18n="shopping.yourList">Valitsemasi tuotteet</p>
+                <h3 id="basket-title">Ei vielä tuotteita</h3>
+                <p class="basket-description" id="basket-description">Valitse tuotteita, niin ehdotamme reseptejä.</p>
+                <p class="basket-label" data-i18n="shopping.atHome">Tuotteet, joita sinulla jo on</p>
+                <ul class="selected-product-list" id="selected-product-list"></ul>
+                <div class="basket-divider"></div>
+                <label class="preference-label" for="preferences"><span data-i18n="shopping.preferences">Reseptitoiveet</span><span data-i18n="shopping.optional">valinnainen</span></label>
+                <textarea id="preferences" maxlength="300" data-i18n-placeholder="shopping.placeholder" placeholder="Esim. kasvisruokaa"></textarea>
+                <button class="primary-button" id="grok-button" type="button"><span>✦</span><span data-i18n="shopping.grok">Luo idea Grokilla</span><span class="button-arrow">↗</span></button>
+                <p class="ai-caption" data-i18n="shopping.aiCaption">Tekoälyn resepti-idea valitsemistasi tuotteista</p>
+                <div class="grok-result" id="grok-result" hidden aria-live="polite"></div>
+              </aside>
+              <aside class="purchase-list-card">
+                <p class="eyebrow" data-i18n="shopping.purchaseList">Ostoslista</p>
+                <h3 id="shopping-list-title">Ei vielä ostettavaa</h3>
+                <p class="purchase-list-hint" data-i18n="shopping.listHint">Reseptistä lisätään listalle vain tuotteet, joita et ole merkinnyt kotoa löytyviksi.</p>
+                <ul class="purchase-list-items" id="shopping-list-items"></ul>
+                <button class="secondary-button" id="print-list-button" type="button" disabled data-i18n="shopping.print">Tulosta lista</button>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <section class="page-panel articles-section content-section" id="artikkelit" data-page-panel="articles" hidden>
+          <div class="section-heading"><div><p class="eyebrow" data-i18n="articles.eyebrow">Artikkelit</p><h2 data-i18n="articles.title">Tietoa, jota voi hyödyntää arjessa</h2></div></div>
+          <div class="article-grid">
+            <article class="article-card"><span>01 / RAVITSEMUS</span><h3 data-i18n="articles.oneTitle">Ravitsemuksen perusteet</h3><p data-i18n="articles.oneText">Mitä makroravintoaineet ovat ja mistä niitä saa?</p><a href="#ravitsemus" data-i18n="articles.read">Lue lisää ↗</a></article>
+            <article class="article-card"><span>02 / POHJOINEN</span><h3 data-i18n="articles.twoTitle">Pohjoismainen ruokavalio</h3><p data-i18n="articles.twoText">Kaura, marjat, kala ja sesongin kasvikset osana ruokakulttuuria.</p><a href="#pohjoinen" data-i18n="articles.read">Lue lisää ↗</a></article>
+            <article class="article-card"><span>03 / KAUPAT</span><h3 data-i18n="articles.threeTitle">Ostoksilla Suomessa</h3><p data-i18n="articles.threeText">Näin löydät tuttuja raaka-aineita lähikauppojen valikoimista.</p><a href="#kaupat" data-i18n="articles.read">Lue lisää ↗</a></article>
+          </div>
+          <p class="source-note"><span data-i18n="articles.sources">Ravitsemustiedon lähteitä:</span>
+            <a href="https://thl.fi/" target="_blank" rel="noreferrer">THL ↗</a>
+            <a href="https://fineli.fi/fineli/en/index" target="_blank" rel="noreferrer">Fineli ↗</a>
+            <a href="https://pub.norden.org/nord2023-003/" target="_blank" rel="noreferrer">Nordic Nutrition Recommendations 2023 ↗</a>
+          </p>
+        </section>
+      </main>
+      <footer class="footer"><a class="brand footer-brand" href="#etusivu"><span class="brand-mark">N</span><span>NutriSuomi</span></a><span data-i18n="footer.note">Tietoa ruoasta, ilman tiukkoja sääntöjä.</span><span>© 2026 NutriSuomi</span></footer>
+    </div>
+    <section class="print-sheet" id="print-sheet" hidden aria-label="Ostoslista"></section>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
